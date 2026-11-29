@@ -3,15 +3,15 @@
     "source": "https://github.com/ggml-org/llama.cpp",
     "package": "ggml-org/llama.cpp",
     "tag_filter": "^v\\d+\\.\\d+\\.\\d+$",
-    "date": "2026-11-13T09:09:55Z",
+    "date": "2026-11-26T07:35:32Z",
     "target": "",
     "description": "LLM inference in C/C++"
   },
-  "version": "1.0.0",
+  "version": "1.1.0",
   "auto_accept_updates": false,
   "method": "fetch_content",
   "url": "https://github.com/ggml-org/llama.cpp/archive/refs/tags/v{{version}}.zip",
-  "url_hash": "SHA256=b8d90ec2be080e8834d05e4449793160d68d62518f614be4248d380f3b7c118b",
+  "url_hash": "SHA256=7edf799071d399e9c42b96b08d1f9d2fcb82e0413aba137a445206134f6238dc",
   "update_disconnected": true,
   "options": {}
 }

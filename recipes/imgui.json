@@ -3,14 +3,14 @@
     "source": "https://github.com/ocornut/imgui",
     "package": "ocornut/imgui",
     "tag_filter": "",
-    "date": "2026-10-14T14:46:54Z",
+    "date": "2026-11-26T14:14:45Z",
     "target": "",
     "description": "Dear ImGui: Bloat-free Graphical User interface for C++ with minimal dependencies"
   },
-  "version": "1.93.0",
+  "version": "1.93.1",
   "method": "fetch_content",
   "url": "https://github.com/ocornut/imgui/archive/refs/tags/v{{version}}.zip",
-  "url_hash": "SHA256=e21907fd8dd5ea59aa00538632a02ad0a3ededb4ddc533b94702331fbcd6c470",
+  "url_hash": "SHA256=46995be2b3185c6132491673635945b0b18b22a4d28f31ef0e6f331ac165a267",
   "update_disconnected": true,
   "options": {}
 }
