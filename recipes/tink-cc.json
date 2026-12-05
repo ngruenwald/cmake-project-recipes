@@ -3,14 +3,14 @@
     "source": "https://github.com/tink-crypto/tink-cc",
     "package": "tink-crypto/tink-cc",
     "tag_filter": "",
-    "date": "2026-09-14T09:22:12Z",
+    "date": "2026-12-03T10:52:29Z",
     "target": "tink::static",
     "description": "C++ implementation of Tink"
   },
-  "version": "2.9.2",
+  "version": "3.0.0",
   "method": "fetch_content",
   "url": "https://github.com/tink-crypto/tink-cc/archive/refs/tags/v{{version}}.zip",
-  "url_hash": "SHA256=f5259652e09e26ca4a00c16c009a0930c18be0568e3fe34645db4208ebb57f8c",
+  "url_hash": "SHA256=b48727dbb7fbb5deefedf2683e01e97d674b5351c5c257f6a1d92acd511c03e7",
   "update_disconnected": true,
   "options": {
     "TINK_BUILD_TESTS": "OFF"

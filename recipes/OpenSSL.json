@@ -3,14 +3,14 @@
     "source": "https://github.com/openssl/openssl",
     "package": "openssl/openssl",
     "tag_filter": "^openssl-\\d+\\.\\d+\\.\\d+$",
-    "date": "2026-10-23T12:16:44Z",
+    "date": "2026-12-01T14:08:33Z",
     "target": "OpenSSL::Crypto, OpenSSL::SSL",
     "description": "TLS/SSL and crypto library"
   },
-  "version": "4.1.0",
+  "version": "4.1.1",
   "method": "external_project",
   "url": "https://github.com/openssl/openssl/archive/refs/tags/openssl-{{version}}.zip",
-  "url_hash": "SHA256=442b074015c7979a00ec0a123d96296eb10a9d06395d2ba419f290bfa16d85f2",
+  "url_hash": "SHA256=503d9053236e09a6db5aa9acd254a2c3c7a6e0e2f7f02575aac051a1c1a048e4",
   "configure_command": [
     "./Configure",
     "-static",

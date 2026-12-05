@@ -3,14 +3,14 @@
     "source": "https://github.com/freeswitch/sofia-sip",
     "package": "freeswitch/sofia-sip",
     "tag_filter": "",
-    "date": "2026-10-27T15:57:25Z",
+    "date": "2026-12-04T18:36:36Z",
     "target": "",
     "description": "Sofia-SIP is an open-source SIP User-Agent library, compliant with the IETF RFC3261 specification."
   },
-  "version": "1.13.19",
+  "version": "1.13.20",
   "method": "fetch_content",
   "url": "https://github.com/freeswitch/sofia-sip/archive/refs/tags/v{{version}}.tar.gz",
-  "url_hash": "SHA256=88edf0739dd57d4ec74ef3fcbcd6fd807526b446dd10afcb7f1e0b1d07f33409",
+  "url_hash": "SHA256=a604fe21443b6ee37de1bf46c5e57db08c04ed604e2ba261a6af4031189e1e9f",
   "update_disconnected": true,
   "options": {}
 }

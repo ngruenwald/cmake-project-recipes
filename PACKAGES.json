@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-29 09:14:07.518264+00:00",
+  "date": "2026-12-05 10:49:08.489233+00:00",
   "packages": [
     {
       "name": "3gpp_26268",
@@ -220,10 +220,10 @@
     },
     {
       "name": "cpp-httplib",
-      "version": "0.68.0",
+      "version": "0.69.0",
       "description": "A C++ header-only HTTP/HTTPS server and client library",
       "project": "https://github.com/yhirose/cpp-httplib",
-      "updated": "2026-11-28T14:33:10Z"
+      "updated": "2026-11-29T15:32:58Z"
     },
     {
       "name": "cpp-mmaplib",
@@ -374,10 +374,10 @@
     },
     {
       "name": "fizz",
-      "version": "2026.11.23.00",
+      "version": "2026.11.30.00",
       "description": "C++14 implementation of the TLS-1.3 standard",
       "project": "https://github.com/facebookincubator/fizz",
-      "updated": "2026-11-22T17:33:29Z"
+      "updated": "2026-11-29T17:33:39Z"
     },
     {
       "name": "fkYAML",
@@ -465,10 +465,10 @@
     },
     {
       "name": "grpc",
-      "version": "1.85.4",
+      "version": "1.86.0",
       "description": "The C based gRPC (C++, Python, Ruby, Objective-C, PHP, C#)",
       "project": "https://github.com/grpc/grpc",
-      "updated": "2026-11-20T22:12:15Z"
+      "updated": "2026-11-30T07:23:58Z"
     },
     {
       "name": "gsl",
@@ -626,10 +626,10 @@
     },
     {
       "name": "libvault",
-      "version": "0.63.0",
+      "version": "0.64.0",
       "description": "A C++ library for Hashicorp Vault",
       "project": "https://github.com/abedra/libvault",
-      "updated": "2025-06-15T13:04:06Z"
+      "updated": "2026-12-04T00:55:47Z"
     },
     {
       "name": "libwebm",
@@ -654,10 +654,10 @@
     },
     {
       "name": "llama.cpp",
-      "version": "1.1.0",
+      "version": "1.1.1",
       "description": "LLM inference in C/C++",
       "project": "https://github.com/ggml-org/llama.cpp",
-      "updated": "2026-11-26T07:35:32Z"
+      "updated": "2026-12-04T07:17:21Z"
     },
     {
       "name": "lyra",
@@ -703,10 +703,10 @@
     },
     {
       "name": "mediapipe",
-      "version": "1.2.3",
+      "version": "1.3.0",
       "description": "Cross-platform, customizable ML solutions for live and streaming media.",
       "project": "https://github.com/google/mediapipe",
-      "updated": "2026-11-11T23:11:55Z"
+      "updated": "2026-12-03T22:44:18Z"
     },
     {
       "name": "memory",
@@ -728,6 +728,13 @@
       "description": "Headers Only C++11 CPU Vector Graphics. no std-lib, no FPU and no GPU required !",
       "project": "https://github.com/micro-gl/micro-gl",
       "updated": ""
+    },
+    {
+      "name": "miniaudio",
+      "version": "0.11.26",
+      "description": "Audio playback and capture library written in C, in a single source file.",
+      "project": "https://github.com/mackron/miniaudio",
+      "updated": "2026-10-31T03:40:09Z"
     },
     {
       "name": "mp-units",
@@ -808,10 +815,10 @@
     },
     {
       "name": "openssl",
-      "version": "4.1.0",
+      "version": "4.1.1",
       "description": "TLS/SSL and crypto library",
       "project": "https://github.com/openssl/openssl",
-      "updated": "2026-10-23T12:16:44Z"
+      "updated": "2026-12-01T14:08:33Z"
     },
     {
       "name": "opentelemetry-cpp",
@@ -878,10 +885,10 @@
     },
     {
       "name": "proxygen",
-      "version": "2026.11.23.00",
+      "version": "2026.11.30.00",
       "description": "A collection of C++ HTTP libraries including an easy to use HTTP server.",
       "project": "https://github.com/facebook/proxygen",
-      "updated": "2026-11-23T14:38:37Z"
+      "updated": "2026-11-29T17:33:39Z"
     },
     {
       "name": "pugixml",
@@ -941,10 +948,10 @@
     },
     {
       "name": "resiprocate",
-      "version": "1.14.0",
+      "version": "1.15.0",
       "description": "C++ implementation of SIP, ICE, TURN and related protocols.",
       "project": "https://github.com/resiprocate/resiprocate",
-      "updated": "2026-06-18T15:39:13Z"
+      "updated": "2026-12-02T18:00:42Z"
     },
     {
       "name": "scnlib",
@@ -976,10 +983,10 @@
     },
     {
       "name": "simdjson",
-      "version": "5.3.0",
+      "version": "5.4.0",
       "description": "Parsing gigabytes of JSON per second : used by Facebook/Meta Velox, the Node.js runtime, ClickHouse, WatermelonDB, Apache Doris, Milvus, StarRocks",
       "project": "https://github.com/simdjson/simdjson",
-      "updated": "2026-11-22T23:05:51Z"
+      "updated": "2026-12-03T20:00:56Z"
     },
     {
       "name": "sobjectizer",
@@ -990,10 +997,10 @@
     },
     {
       "name": "sofia-sip",
-      "version": "1.13.19",
+      "version": "1.13.20",
       "description": "Sofia-SIP is an open-source SIP User-Agent library, compliant with the IETF RFC3261 specification.",
       "project": "https://github.com/freeswitch/sofia-sip",
-      "updated": "2026-10-27T15:57:25Z"
+      "updated": "2026-12-04T18:36:36Z"
     },
     {
       "name": "spdlog",
@@ -1004,10 +1011,10 @@
     },
     {
       "name": "speech.cpp",
-      "version": "0.11.2",
+      "version": "0.12.0",
       "description": "Speech synthesis, speech recognition and voice activity detection for voice conversation, in C++ on ggml: Qwen3-TTS, Irodori-TTS, Qwen3-ASR, ReazonSpeech, parakeet and Silero VAD on Metal, Vulkan and the CPU, with an OpenAI-compatible server and live transcription.",
       "project": "https://github.com/nyosegawa/speech.cpp",
-      "updated": "2026-11-21T20:57:46Z"
+      "updated": "2026-12-04T09:16:15Z"
     },
     {
       "name": "sql-builder",
@@ -1137,10 +1144,10 @@
     },
     {
       "name": "tink-cc",
-      "version": "2.9.2",
+      "version": "3.0.0",
       "description": "C++ implementation of Tink",
       "project": "https://github.com/tink-crypto/tink-cc",
-      "updated": "2026-09-14T09:22:12Z"
+      "updated": "2026-12-03T10:52:29Z"
     },
     {
       "name": "toml11",

@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "source": "https://github.com/mackron/miniaudio",
+    "package": "mackron/miniaudio",
+    "tag_filter": "",
+    "date": "2026-10-31T03:40:09Z",
+    "target": "miniaudio, miniaudio_libvorbis, miniaudio_libopus",
+    "description": "Audio playback and capture library written in C, in a single source file."
+  },
+  "version": "0.11.26",
+  "method": "fetch_content",
+  "url": "https://github.com/mackron/miniaudio/archive/refs/tags/{{version}}.zip",
+  "url_hash": "SHA256=2c32ba8ffd31c1f1a3d0a7a8398dd6f44640848193e4b7a96a07b5c6ef1cf524",
+  "update_disconnected": true,
+  "options": {
+    "MINIAUDIO_BUILD_EXAMPLES": "OFF",
+    "MINIAUDIO_BUILD_TESTS": "OFF",
+    "MINIAUDIO_BUILD_TOOLS": "OFF",
+    "MINIAUDIO_INSTALL": "OFF"
+  }
+}
