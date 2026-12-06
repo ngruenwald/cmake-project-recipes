@@ -3,14 +3,14 @@
     "source": "https://github.com/simdjson/simdjson",
     "package": "simdjson/simdjson",
     "tag_filter": "",
-    "date": "2026-12-03T20:00:56Z",
+    "date": "2026-12-05T20:43:07Z",
     "target": "simdjson::simdjson, simdjson::simdjson_static",
     "description": "Parsing gigabytes of JSON per second : used by Facebook/Meta Velox, the Node.js runtime, ClickHouse, WatermelonDB, Apache Doris, Milvus, StarRocks"
   },
-  "version": "5.4.0",
+  "version": "5.4.1",
   "method": "fetch_content",
   "url": "https://github.com/simdjson/simdjson/archive/refs/tags/v{{version}}.tar.gz",
-  "url_hash": "SHA256=8e50748fe5a0420ab0d6a9a29d5bac35634c67a7b829e7686c247f866bbd3375",
+  "url_hash": "SHA256=0119ec0ffff509ab7f2538c750efb509b21ebbcdf20dbb8f329094b2dfaa7b8c",
   "update_disconnected": true,
   "options": {
     "SIMDJSON_BUILD_STATIC_LIB": "ON",

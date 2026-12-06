@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-05 10:49:08.489233+00:00",
+  "date": "2026-12-06 12:31:59.156094+00:00",
   "packages": [
     {
       "name": "3gpp_26268",
@@ -220,10 +220,10 @@
     },
     {
       "name": "cpp-httplib",
-      "version": "0.69.0",
+      "version": "0.70.0",
       "description": "A C++ header-only HTTP/HTTPS server and client library",
       "project": "https://github.com/yhirose/cpp-httplib",
-      "updated": "2026-11-29T15:32:58Z"
+      "updated": "2026-12-05T17:50:35Z"
     },
     {
       "name": "cpp-mmaplib",
@@ -626,10 +626,10 @@
     },
     {
       "name": "libvault",
-      "version": "0.64.0",
+      "version": "0.65.0",
       "description": "A C++ library for Hashicorp Vault",
       "project": "https://github.com/abedra/libvault",
-      "updated": "2026-12-04T00:55:47Z"
+      "updated": "2026-12-06T06:10:15Z"
     },
     {
       "name": "libwebm",
@@ -983,10 +983,10 @@
     },
     {
       "name": "simdjson",
-      "version": "5.4.0",
+      "version": "5.4.1",
       "description": "Parsing gigabytes of JSON per second : used by Facebook/Meta Velox, the Node.js runtime, ClickHouse, WatermelonDB, Apache Doris, Milvus, StarRocks",
       "project": "https://github.com/simdjson/simdjson",
-      "updated": "2026-12-03T20:00:56Z"
+      "updated": "2026-12-05T20:43:07Z"
     },
     {
       "name": "sobjectizer",
@@ -1193,10 +1193,10 @@
     },
     {
       "name": "utfcpp",
-      "version": "5.0.0",
+      "version": "5.0.1",
       "description": "UTF-8 with C++ in a Portable Way",
       "project": "https://github.com/nemtrif/utfcpp",
-      "updated": "2026-11-15T00:58:32Z"
+      "updated": "2026-12-05T20:12:50Z"
     },
     {
       "name": "vireo",
