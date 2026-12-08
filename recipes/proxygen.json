@@ -3,14 +3,14 @@
     "source": "https://github.com/facebook/proxygen",
     "package": "facebook/proxygen",
     "tag_filter": "",
-    "date": "2026-11-29T17:33:39Z",
+    "date": "2026-12-07T02:34:08Z",
     "target": "",
     "description": "A collection of C++ HTTP libraries including an easy to use HTTP server."
   },
-  "version": "2026.11.30.00",
+  "version": "2026.12.07.00",
   "method": "fetch_content",
   "url": "https://github.com/facebook/proxygen/archive/refs/tags/v{{version}}.zip",
-  "url_hash": "SHA256=3c1ddf8aa28ec3c0cfdf75d7e8e2a436a30798e4c824e50e0e74d24099d47d91",
+  "url_hash": "SHA256=aed35043a3b5fb3ff7851431afa4d180ed2fbd9e9f59d3cd9d33df02244473e2",
   "update_disconnected": true,
   "options": {}
 }

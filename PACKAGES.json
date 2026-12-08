@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-06 12:31:59.156094+00:00",
+  "date": "2026-12-08 14:41:25.977983+00:00",
   "packages": [
     {
       "name": "3gpp_26268",
@@ -374,10 +374,10 @@
     },
     {
       "name": "fizz",
-      "version": "2026.11.30.00",
+      "version": "2026.12.07.00",
       "description": "C++14 implementation of the TLS-1.3 standard",
       "project": "https://github.com/facebookincubator/fizz",
-      "updated": "2026-11-29T17:33:39Z"
+      "updated": "2026-12-06T17:33:06Z"
     },
     {
       "name": "fkYAML",
@@ -626,10 +626,10 @@
     },
     {
       "name": "libvault",
-      "version": "0.65.0",
+      "version": "1.0.0",
       "description": "A C++ library for Hashicorp Vault",
       "project": "https://github.com/abedra/libvault",
-      "updated": "2026-12-06T06:10:15Z"
+      "updated": "2026-12-06T19:47:30Z"
     },
     {
       "name": "libwebm",
@@ -885,10 +885,10 @@
     },
     {
       "name": "proxygen",
-      "version": "2026.11.30.00",
+      "version": "2026.12.07.00",
       "description": "A collection of C++ HTTP libraries including an easy to use HTTP server.",
       "project": "https://github.com/facebook/proxygen",
-      "updated": "2026-11-29T17:33:39Z"
+      "updated": "2026-12-07T02:34:08Z"
     },
     {
       "name": "pugixml",
@@ -1011,10 +1011,10 @@
     },
     {
       "name": "speech.cpp",
-      "version": "0.12.0",
+      "version": "0.14.0",
       "description": "Speech synthesis, speech recognition and voice activity detection for voice conversation, in C++ on ggml: Qwen3-TTS, Irodori-TTS, Qwen3-ASR, ReazonSpeech, parakeet and Silero VAD on Metal, Vulkan and the CPU, with an OpenAI-compatible server and live transcription.",
       "project": "https://github.com/nyosegawa/speech.cpp",
-      "updated": "2026-12-04T09:16:15Z"
+      "updated": "2026-12-08T03:40:52Z"
     },
     {
       "name": "sql-builder",

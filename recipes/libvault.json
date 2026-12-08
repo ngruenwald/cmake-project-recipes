@@ -3,14 +3,14 @@
     "source": "https://github.com/abedra/libvault",
     "package": "abedra/libvault",
     "tag_filter": "",
-    "date": "2026-12-06T06:10:15Z",
+    "date": "2026-12-06T19:47:30Z",
     "target": "",
     "description": "A C++ library for Hashicorp Vault"
   },
-  "version": "0.65.0",
+  "version": "1.0.0",
   "method": "fetch_content",
   "url": "https://github.com/abedra/libvault/archive/refs/tags/v{{version}}.zip",
-  "url_hash": "SHA256=26c657fc7c21615e213fe5ec09298e9a18c467640d33213c4f0717d782684a2b",
+  "url_hash": "SHA256=63273abfea062bb7dfbb9fe6ca0a2991f2150772c9aeab50bf221ce0a9acbd89",
   "update_disconnected": true,
   "options": {}
 }
