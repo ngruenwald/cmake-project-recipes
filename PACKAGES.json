@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-08 14:41:25.977983+00:00",
+  "date": "2026-12-09 18:50:34.045951+00:00",
   "packages": [
     {
       "name": "3gpp_26268",
@@ -297,10 +297,10 @@
     },
     {
       "name": "curl",
-      "version": "8_23_0",
+      "version": "8_24_0",
       "description": "A command line tool and library for transferring data with URL syntax...",
       "project": "https://github.com/curl/curl",
-      "updated": "2026-10-14T05:51:16Z"
+      "updated": "2026-12-09T06:45:15Z"
     },
     {
       "name": "cxxopts",
@@ -934,10 +934,10 @@
     },
     {
       "name": "re",
-      "version": "4.13.0",
+      "version": "4.14.0",
       "description": "Generic library for real-time communications with async IO support",
       "project": "https://github.com/baresip/re",
-      "updated": "2026-11-04T19:14:13Z"
+      "updated": "2026-12-08T11:49:12Z"
     },
     {
       "name": "readerwriterqueue",
@@ -990,10 +990,10 @@
     },
     {
       "name": "sobjectizer",
-      "version": "5.8.7-alpha1",
+      "version": "5.8.7.1",
       "description": "An implementation of Actor, Publish-Subscribe, and CSP models in one rather small C++ framework. With performance, quality, and stability proved by years in the production.",
       "project": "https://github.com/Stiffstream/sobjectizer",
-      "updated": "2026-11-17T05:54:52Z"
+      "updated": "2026-12-08T15:39:26Z"
     },
     {
       "name": "sofia-sip",
@@ -1011,10 +1011,10 @@
     },
     {
       "name": "speech.cpp",
-      "version": "0.14.0",
+      "version": "0.15.0",
       "description": "Speech synthesis, speech recognition and voice activity detection for voice conversation, in C++ on ggml: Qwen3-TTS, Irodori-TTS, Qwen3-ASR, ReazonSpeech, parakeet and Silero VAD on Metal, Vulkan and the CPU, with an OpenAI-compatible server and live transcription.",
       "project": "https://github.com/nyosegawa/speech.cpp",
-      "updated": "2026-12-08T03:40:52Z"
+      "updated": "2026-12-08T16:20:32Z"
     },
     {
       "name": "sql-builder",
