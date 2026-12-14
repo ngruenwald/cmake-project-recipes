@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-09 18:50:34.045951+00:00",
+  "date": "2026-12-14 17:49:32.628642+00:00",
   "packages": [
     {
       "name": "3gpp_26268",
@@ -206,10 +206,10 @@
     },
     {
       "name": "cosmopolitan",
-      "version": "4.0.2",
+      "version": "5.1.0",
       "description": "build-once run-anywhere c library",
       "project": "https://github.com/jart/cosmopolitan",
-      "updated": "2025-01-05T21:56:24Z"
+      "updated": "2026-12-14T01:19:19Z"
     },
     {
       "name": "cpp-dump",
@@ -374,10 +374,10 @@
     },
     {
       "name": "fizz",
-      "version": "2026.12.07.00",
+      "version": "2026.12.14.00",
       "description": "C++14 implementation of the TLS-1.3 standard",
       "project": "https://github.com/facebookincubator/fizz",
-      "updated": "2026-12-06T17:33:06Z"
+      "updated": "2026-12-14T10:40:58Z"
     },
     {
       "name": "fkYAML",
@@ -675,10 +675,10 @@
     },
     {
       "name": "mach",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "description": "Mach brings routing, controllers, dependency injection, middleware, validation, JSON binding, and modern application architecture to high-performance C++20 HTTP services.",
       "project": "https://github.com/machframework/mach",
-      "updated": "2026-09-24T12:56:05Z"
+      "updated": "2026-12-05T20:50:27Z"
     },
     {
       "name": "magic_enum",
@@ -703,10 +703,10 @@
     },
     {
       "name": "mediapipe",
-      "version": "1.3.0",
+      "version": "1.4.0",
       "description": "Cross-platform, customizable ML solutions for live and streaming media.",
       "project": "https://github.com/google/mediapipe",
-      "updated": "2026-12-03T22:44:18Z"
+      "updated": "2026-12-11T22:25:00Z"
     },
     {
       "name": "memory",
@@ -857,10 +857,10 @@
     },
     {
       "name": "pocketpy",
-      "version": "2.2.0",
+      "version": "2.2.1",
       "description": "Portable Python 3.x Interpreter in Modern C",
       "project": "https://github.com/blueloveth/pocketpy",
-      "updated": "2026-09-02T09:48:37Z"
+      "updated": "2026-12-12T08:15:52Z"
     },
     {
       "name": "portaudio",
@@ -885,10 +885,10 @@
     },
     {
       "name": "proxygen",
-      "version": "2026.12.07.00",
+      "version": "2026.12.14.00",
       "description": "A collection of C++ HTTP libraries including an easy to use HTTP server.",
       "project": "https://github.com/facebook/proxygen",
-      "updated": "2026-12-07T02:34:08Z"
+      "updated": "2026-12-14T15:14:56Z"
     },
     {
       "name": "pugixml",
@@ -1011,10 +1011,10 @@
     },
     {
       "name": "speech.cpp",
-      "version": "0.15.0",
+      "version": "0.18.1",
       "description": "Speech synthesis, speech recognition and voice activity detection for voice conversation, in C++ on ggml: Qwen3-TTS, Irodori-TTS, Qwen3-ASR, ReazonSpeech, parakeet and Silero VAD on Metal, Vulkan and the CPU, with an OpenAI-compatible server and live transcription.",
       "project": "https://github.com/nyosegawa/speech.cpp",
-      "updated": "2026-12-08T16:20:32Z"
+      "updated": "2026-12-14T09:46:10Z"
     },
     {
       "name": "sql-builder",

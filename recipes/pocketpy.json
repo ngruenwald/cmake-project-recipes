@@ -3,14 +3,14 @@
     "source": "https://github.com/blueloveth/pocketpy",
     "package": "blueloveth/pocketpy",
     "tag_filter": "",
-    "date": "2026-09-02T09:48:37Z",
+    "date": "2026-12-12T08:15:52Z",
     "target": "",
     "description": "Portable Python 3.x Interpreter in Modern C"
   },
-  "version": "2.2.0",
+  "version": "2.2.1",
   "method": "fetch_content",
   "url": "https://github.com/blueloveth/pocketpy/archive/refs/tags/v{{version}}.zip",
-  "url_hash": "SHA256=bc418838794bfe1a94d44bf23051d0728723f03c1e3ac2c4e50635168c17b391",
+  "url_hash": "SHA256=863e78d98fcdd04346247d76e255b96828a0a855b1c0336cb1504cf2fc402733",
   "update_disconnected": true,
   "options": {}
 }

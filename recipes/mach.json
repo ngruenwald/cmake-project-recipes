@@ -3,11 +3,11 @@
     "source": "https://github.com/machframework/mach",
     "package": "machframework/mach",
     "tag_filter": "",
-    "date": "2026-09-24T12:56:05Z",
+    "date": "2026-12-05T20:50:27Z",
     "target": "fmt::fmt",
     "description": "Mach brings routing, controllers, dependency injection, middleware, validation, JSON binding, and modern application architecture to high-performance C++20 HTTP services."
   },
-  "version": "1.0.0",
+  "version": "1.1.0",
   "method": "fetch_content",
   "url": "https://github.com/machframework/mach/archive/refs/tags/v{{version}}.zip",
   "options": {
@@ -17,5 +17,5 @@
     "MACH_BUILD_TESTS": "OFF",
     "MACH_BUILD_BENCHMARKS": "OFF"
   },
-  "url_hash": "SHA256=e698ba4cdf7e3dbd8a5895e8973a3403a7141a4f3a90f711edabe1e2a915c4d4"
+  "url_hash": "SHA256=eca51cdc4d7a4d8345707f0c77ce07e50b54dd44dc5072c772617f68d05caeca"
 }

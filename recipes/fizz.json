@@ -3,14 +3,14 @@
     "source": "https://github.com/facebookincubator/fizz",
     "package": "facebookincubator/fizz",
     "tag_filter": "",
-    "date": "2026-12-06T17:33:06Z",
+    "date": "2026-12-14T10:40:58Z",
     "target": "",
     "description": "C++14 implementation of the TLS-1.3 standard"
   },
-  "version": "2026.12.07.00",
+  "version": "2026.12.14.00",
   "method": "fetch_content",
   "url": "https://github.com/facebookincubator/fizz/archive/refs/tags/v{{version}}.zip",
-  "url_hash": "SHA256=85a34f2171f820e1da7e898ba5267d76e059e0efc491e55394f4926100aca950",
+  "url_hash": "SHA256=3929fabcc8638bf9e7aeb1500abd6262c783a2fac41d288fe9f66cd8a463e5ca",
   "update_disconnected": true,
   "options": {}
 }
