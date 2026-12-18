@@ -3,14 +3,14 @@
     "source": "https://github.com/google/mediapipe",
     "package": "google/mediapipe",
     "tag_filter": "",
-    "date": "2026-12-11T22:25:00Z",
+    "date": "2026-12-18T17:54:56Z",
     "target": "",
     "description": "Cross-platform, customizable ML solutions for live and streaming media."
   },
-  "version": "1.4.0",
+  "version": "1.5.0",
   "method": "fetch_content",
   "url": "https://github.com/google/mediapipe/archive/refs/tags/v{{version}}.zip",
-  "url_hash": "SHA256=b640a551724e8f88be0ac8df073bc2be6076e70ec3ca920bfff5b7c8699503cc",
+  "url_hash": "SHA256=1d63440b287f96288db40c5ce63150b877062267b652542ea064b71de98a7025",
   "update_disconnected": true,
   "options": {}
 }

@@ -3,14 +3,14 @@
     "source": "https://github.com/rollbear/strong_type",
     "package": "rollbear/strong_type",
     "tag_filter": "^v\\d+$",
-    "date": "2026-07-15T12:33:37Z",
+    "date": "2026-12-17T07:41:06Z",
     "target": "strong_type::strong_type",
     "description": "An additive strong typedef library for C++14/17/20"
   },
-  "version": "16",
+  "version": "17",
   "method": "fetch_content",
   "url": "https://github.com/rollbear/strong_type/archive/refs/tags/v{{version}}.zip",
-  "url_hash": "SHA256=79fd517006f839c575de1f67eee2c591dbfb955ad62de23870db12ea49b415c0",
+  "url_hash": "SHA256=e28342ced5abb91f93dece30b32e811ab87d80cf0777ca3990ff05b893d1dba8",
   "update_disconnected": true,
   "options": {
     "STRONG_TYPE_UNIT_TEST": "OFF"
