@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-18 18:42:52.443097+00:00",
+  "date": "2026-12-21 16:05:52.339688+00:00",
   "packages": [
     {
       "name": "3gpp_26268",
@@ -66,10 +66,10 @@
     },
     {
       "name": "asio",
-      "version": "1-39-0",
+      "version": "1-40-0",
       "description": "Asio C++ Library",
       "project": "https://github.com/chriskohlhoff/asio",
-      "updated": "2026-11-06T22:30:06Z"
+      "updated": "2026-12-19T22:48:08Z"
     },
     {
       "name": "backward-cpp",
@@ -598,10 +598,10 @@
     },
     {
       "name": "libgit2",
-      "version": "1.9.8",
+      "version": "2.0.0",
       "description": "A cross-platform, linkable library implementation of Git that you can use in your application.",
       "project": "https://github.com/libgit2/libgit2",
-      "updated": "2026-12-14T18:14:01Z"
+      "updated": "2026-12-19T18:00:44Z"
     },
     {
       "name": "libharu",
@@ -766,10 +766,10 @@
     },
     {
       "name": "nghttp2",
-      "version": "1.71.0",
+      "version": "1.72.0",
       "description": "nghttp2 - HTTP/2 C Library and tools",
       "project": "https://github.com/nghttp2/nghttp2",
-      "updated": "2026-11-02T12:44:06Z"
+      "updated": "2026-12-21T12:09:05Z"
     },
     {
       "name": "nng",
@@ -983,10 +983,10 @@
     },
     {
       "name": "simdjson",
-      "version": "5.4.1",
+      "version": "5.5.0",
       "description": "Parsing gigabytes of JSON per second : used by Facebook/Meta Velox, the Node.js runtime, ClickHouse, WatermelonDB, Apache Doris, Milvus, StarRocks",
       "project": "https://github.com/simdjson/simdjson",
-      "updated": "2026-12-05T20:43:07Z"
+      "updated": "2026-12-20T14:46:21Z"
     },
     {
       "name": "sobjectizer",
@@ -1011,10 +1011,10 @@
     },
     {
       "name": "speech.cpp",
-      "version": "0.19.0",
+      "version": "0.20.0",
       "description": "Speech synthesis, speech recognition and voice activity detection for voice conversation, in C++ on ggml: Qwen3-TTS, Irodori-TTS, Qwen3-ASR, ReazonSpeech, parakeet and Silero VAD on Metal, Vulkan and the CPU, with an OpenAI-compatible server and live transcription.",
       "project": "https://github.com/nyosegawa/speech.cpp",
-      "updated": "2026-12-16T13:50:11Z"
+      "updated": "2026-12-19T07:40:57Z"
     },
     {
       "name": "sql-builder",

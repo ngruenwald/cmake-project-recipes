@@ -3,14 +3,14 @@
     "source": "https://github.com/libgit2/libgit2",
     "package": "libgit2/libgit2",
     "tag_filter": "^v\\d+\\.\\d+\\.\\d+$",
-    "date": "2026-12-14T18:14:01Z",
+    "date": "2026-12-19T18:00:44Z",
     "target": "libgit2",
     "description": "A cross-platform, linkable library implementation of Git that you can use in your application."
   },
-  "version": "1.9.8",
+  "version": "2.0.0",
   "method": "fetch_content",
   "url": "https://github.com/libgit2/libgit2/archive/refs/tags/v{{version}}.zip",
-  "url_hash": "SHA256=7d8ea575b79f3189ddf3e9964a76081d5e18986fed41e27d8d1d77e94b433789",
+  "url_hash": "SHA256=4cf75737e2f872bf351eab161293d0f6dbd3b184f1378a24443698c83c3fe66e",
   "update_disconnected": true,
   "options": {
     "BUILD_SHARED_LIBS": "OFF",
