@@ -3,14 +3,14 @@
     "source": "https://github.com/nyosegawa/speech.cpp",
     "package": "nyosegawa/speech.cpp",
     "tag_filter": "",
-    "date": "2026-12-19T07:40:57Z",
+    "date": "2026-12-24T09:41:25Z",
     "target": "speech-static, speech",
     "description": "Speech synthesis, speech recognition and voice activity detection for voice conversation, in C++ on ggml: Qwen3-TTS, Irodori-TTS, Qwen3-ASR, ReazonSpeech, parakeet and Silero VAD on Metal, Vulkan and the CPU, with an OpenAI-compatible server and live transcription."
   },
-  "version": "0.20.0",
+  "version": "0.20.1",
   "method": "fetch_content",
   "url": "https://github.com/nyosegawa/speech.cpp/archive/refs/tags/{{version}}.zip",
-  "url_hash": "SHA256=d4c052d0c3331fa50dc63c0d5008ef7302377df5bb1d549a540bcb2ad4041234",
+  "url_hash": "SHA256=6fdb6aa9c6826d7612f8f2472ebe58f19ccf519c11b069ea032113fa2026a8a1",
   "update_disconnected": true,
   "options": {
     "BUILD_SHARED_LIBS": "OFF",

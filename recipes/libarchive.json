@@ -3,14 +3,14 @@
     "source": "https://github.com/libarchive/libarchive",
     "package": "libarchive/libarchive",
     "tag_filter": "",
-    "date": "2026-10-30T20:32:39Z",
+    "date": "2026-12-21T22:49:01Z",
     "target": "archive_static, archive",
     "description": "Multi-format archive and compression library"
   },
-  "version": "3.8.11",
+  "version": "3.8.12",
   "method": "fetch_content",
   "url": "https://github.com/libarchive/libarchive/archive/refs/tags/v{{version}}.zip",
-  "url_hash": "SHA256=f378eb0ab7c56f4f3b0e2d978a41f8c3ec389159a699d76aa22ac8cf01cef9af",
+  "url_hash": "SHA256=4b09968725fad1f24982546d2671cf2c9bfca282305ad7518c3b70b616a70068",
   "update_disconnected": true,
   "options": {
     "ENABLE_MBEDTLS": "OFF",

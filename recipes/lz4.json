@@ -3,14 +3,14 @@
     "source": "https://github.com/lz4/lz4",
     "package": "lz4/lz4",
     "tag_filter": "^v\\d+\\.\\d+\\.\\d+$",
-    "date": "2026-11-10T05:21:42Z",
+    "date": "2026-12-24T23:56:41Z",
     "target": "",
     "description": "Extremely Fast Compression algorithm"
   },
-  "version": "1.11.1",
+  "version": "1.12.0",
   "method": "fetch_content",
   "url": "https://github.com/lz4/lz4/archive/refs/tags/v{{version}}.zip",
-  "url_hash": "SHA256=820025b0c391d43a318ab49de67a5bceed017509ee6c8b91dfd1c9eb7fa814ad",
+  "url_hash": "SHA256=bc138182f5e0a511fde377c57630a3ab2ba6d2a73a58c7437775019657a2a359",
   "update_disconnected": true,
   "options": {}
 }

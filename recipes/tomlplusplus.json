@@ -3,14 +3,14 @@
     "source": "https://github.com/marzer/tomlplusplus",
     "package": "marzer/tomlplusplus",
     "tag_filter": "",
-    "date": "2026-11-22T18:34:32Z",
+    "date": "2026-12-22T14:54:43Z",
     "target": "",
     "description": "Header-only TOML config file parser and serializer for C++17."
   },
-  "version": "3.5.1",
+  "version": "3.5.2",
   "method": "fetch_content",
   "url": "https://github.com/marzer/tomlplusplus/archive/refs/tags/v{{version}}.zip",
-  "url_hash": "SHA256=71ebab6792f720487a653978778c6d1be5585b2ea3e055837a27268d08241df4",
+  "url_hash": "SHA256=7797c4c1f6874dc1fd64cab1a2af792176b504d4eb37d4ddba935a775f6cb9ae",
   "update_disconnected": true,
   "options": {}
 }
