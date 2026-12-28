@@ -3,14 +3,14 @@
     "source": "https://github.com/muellan/clipp",
     "package": "muellan/clipp",
     "tag_filter": "",
-    "date": "2026-12-22T17:43:30Z",
+    "date": "2026-12-28T11:00:54Z",
     "target": "",
     "description": "easy to use, powerful & expressive command line argument parsing for modern C++ / single header / usage & doc generation"
   },
-  "version": "1.5.0",
+  "version": "1.5.1",
   "method": "fetch_content",
   "url": "https://github.com/muellan/clipp/archive/refs/tags/v{{version}}.zip",
-  "url_hash": "SHA256=605f147df0c2a0f8b1b26f92680edd801482626c625fb2be88d0d202ce372946",
+  "url_hash": "SHA256=bd6416ca0424f4ac27173bdc4672bbbbade029993d2d684befe2b72eaef0f769",
   "update_disconnected": true,
   "options": {}
 }
