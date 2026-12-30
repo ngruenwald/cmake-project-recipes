@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-28 23:12:36.530673+00:00",
+  "date": "2026-12-30 12:39:23.216851+00:00",
   "packages": [
     {
       "name": "3gpp_26268",
@@ -150,10 +150,10 @@
     },
     {
       "name": "clipp",
-      "version": "1.5.1",
+      "version": "1.5.2",
       "description": "easy to use, powerful & expressive command line argument parsing for modern C++ / single header / usage & doc generation",
       "project": "https://github.com/muellan/clipp",
-      "updated": "2026-12-28T11:00:54Z"
+      "updated": "2026-12-29T19:37:51Z"
     },
     {
       "name": "cmake-modules",
@@ -990,10 +990,10 @@
     },
     {
       "name": "sobjectizer",
-      "version": "5.8.7.1",
+      "version": "5.8.7.3",
       "description": "An implementation of Actor, Publish-Subscribe, and CSP models in one rather small C++ framework. With performance, quality, and stability proved by years in the production.",
       "project": "https://github.com/Stiffstream/sobjectizer",
-      "updated": "2026-12-08T15:39:26Z"
+      "updated": "2026-12-29T11:00:02Z"
     },
     {
       "name": "sofia-sip",
@@ -1158,10 +1158,10 @@
     },
     {
       "name": "tomlplusplus",
-      "version": "3.5.2",
+      "version": "3.5.3",
       "description": "Header-only TOML config file parser and serializer for C++17.",
       "project": "https://github.com/marzer/tomlplusplus",
-      "updated": "2026-12-22T14:54:43Z"
+      "updated": "2026-12-29T15:52:34Z"
     },
     {
       "name": "transwarp",

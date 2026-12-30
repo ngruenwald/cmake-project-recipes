@@ -3,14 +3,14 @@
     "source": "https://github.com/Stiffstream/sobjectizer",
     "package": "Stiffstream/sobjectizer",
     "tag_filter": "",
-    "date": "2026-12-08T15:39:26Z",
+    "date": "2026-12-29T11:00:02Z",
     "target": "sobjectizer::StaticLib",
     "description": "An implementation of Actor, Publish-Subscribe, and CSP models in one rather small C++ framework. With performance, quality, and stability proved by years in the production."
   },
-  "version": "5.8.7.1",
+  "version": "5.8.7.3",
   "method": "fetch_content",
   "url": "https://github.com/Stiffstream/sobjectizer/archive/refs/tags/v.{{version}}.tar.gz",
-  "url_hash": "SHA256=311201a6e62ac7fddb4488b9791a99a274b8e99fa51c19f46d928c16ebe81f33",
+  "url_hash": "SHA256=24833070462b126a22c6c1e7cebda2f6159f66261335f8248c0e86def8b5e4ee",
   "update_disconnected": true,
   "options": {
     "BUILD_ALL": "OFF",
